@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Project Specific
+models/encodings.pickle
+dataset/**
+!dataset/.gitkeep
+
+# OS specific
+.DS_Store
